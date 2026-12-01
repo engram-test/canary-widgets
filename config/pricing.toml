@@ -1,0 +1,14 @@
+# Base prices in cents, and an optional bulk discount: a percentage off
+# when an order has at least `bulk_min` of the kind.
+[sprocket]
+base_cents = 1250
+bulk_min = 100
+bulk_percent = 10
+
+[gear]
+base_cents = 830
+
+[flange]
+base_cents = 2400
+bulk_min = 20
+bulk_percent = 5

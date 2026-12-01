@@ -1,0 +1,9 @@
+[project]
+name = "canary-widgets"
+version = "0.3.1"
+requires-python = ">=3.12"
+# Pinned below 3: see DECISIONS.md.
+dependencies = ["pydantic>=2.6,<3"]
+
+[dependency-groups]
+test = ["pytest>=8"]

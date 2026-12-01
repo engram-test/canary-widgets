@@ -1,0 +1,5 @@
+[
+  {"kind": "sprocket", "quantity": 100, "expected_cents": 112500},
+  {"kind": "gear", "quantity": 3, "expected_cents": 2490},
+  {"kind": "flange", "quantity": 19, "expected_cents": 45600}
+]
